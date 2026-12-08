@@ -1,5 +1,8 @@
 # Animaciones
 
+!!!warning "Si no tienes un proyecto donde haya un personaje saltando"
+    Entonces, descarga este proyecto: [juego-plataformas01](juego-plataformas-01.zip)
+
 ## Nosotros vamos a usar este fichero
 
 [Descarga este fichero de sprites](Standard%20sprites%20upd.png).
